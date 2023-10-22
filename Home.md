@@ -12,5 +12,3 @@
 * Кайнӯса̄мь кӣлл
 
 ***
-
-# 🇬🇧 Welcome to the "Learn Eastern Sami" Wiki!
